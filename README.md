@@ -6,7 +6,7 @@
 
 I build maintainable Android applications with a strong focus on clean architecture, modular design, performance, and modern UI development.
 
-[![Email](https://img.shields.io/badge/Email-vahidmohammadisan%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:vahidmohammadisan@gmail.com)
+[![Email](https://img.shields.io/badge/Email-vahidmohammadisan%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:vmxline@gmail.com)
 [![X](https://img.shields.io/badge/X-@vahidmahammadis-000000?style=flat-square&logo=x&logoColor=white)](https://twitter.com/vahidmahammadis)
 
 </div>
